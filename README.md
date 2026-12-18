@@ -37,6 +37,43 @@ Samochody, muzyka, gaming, sprzęt komputerowy i testowanie nowych rozwiązań. 
 
 ---
 
+## English
+
+Hi! I'm **rockst4r/Ml0dy.Ksi4z3** — I build my own projects, work on online communities, and experiment with web technologies and automation.
+
+### About me
+
+- 💻 I develop Discord bots and tools for online communities.
+- 🌐 I build administration dashboards and web applications.
+- 🛠️ I'm interested in self-hosting, Linux, Docker, and Proxmox.
+- 🎮 I enjoy projects related to gaming, communities, and automation.
+- 🎧 Outside of coding: music, computers, technology, and cars.
+
+### Projects
+
+#### 🤖 Discord & Community
+- **KRAKERS** — a Discord bot featuring community systems, moderation, activity tracking, levels, and administration tools.
+- **Bójki Bajki** — a bot and dashboard for community features and giveaway systems.
+- **Strefa Rockstar** — a Discord bot and web dashboard for managing a server, users, activity, and configuration.
+
+#### 🖥️ Homelab & Infrastructure
+I experiment with my own infrastructure, containers, and self-hosted services. I enjoy understanding how the whole system works — from writing code to deploying it.
+
+### Technologies
+
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript)
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs)
+![Linux](https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux)
+![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker)
+![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git)
+![Discord.js](https://img.shields.io/badge/Discord.js-111111?style=for-the-badge&logo=discord)
+
+### Beyond coding
+
+Cars, music, gaming, computer hardware, and trying out new ideas. I enjoy building projects that solve real problems and can be improved step by step.
+
+---
+
 <div align="center">
 
 **Build • Break • Learn • Improve**
