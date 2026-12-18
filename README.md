@@ -1,8 +1,8 @@
-# rockst4r
+# rockst4r/Ml0dy.Ksi4z3
 
 > Developer • Discord Bots • Web Projects • Self-hosting
 
-Cześć! Jestem **rockst4r** — tworzę własne projekty, rozwijam społeczności internetowe i eksperymentuję z technologiami webowymi oraz automatyzacją.
+Cześć! Jestem **rockst4r/Ml0dy.Ksi4z3** — tworzę własne projekty, rozwijam społeczności internetowe i eksperymentuję z technologiami webowymi oraz automatyzacją.
 
 ## O mnie
 
